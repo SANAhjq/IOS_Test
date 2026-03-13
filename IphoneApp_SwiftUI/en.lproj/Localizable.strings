@@ -1,0 +1,19 @@
+/* 
+  Localizable.strings
+  IphoneApp_SwiftUI
+
+  Created by Kiranmai Sana on 01/02/26.
+  
+*/
+"create_account" = "Create new Account";
+"already_registered" = "Already Registered? Log in here";
+"name_label" = "NAME";
+"enter_name" = "Enter your name";
+"email_label" = "EMAIL";
+"enter_email" = "Enter your email";
+"password_label" = "PASSWORD";
+"enter_password" = "Enter your password";
+"sign_in" = "Sign in";
+"error_name_required" = "Please enter your name";
+"error_email_required" = "Please enter your email";
+"error_password_required" = "Please enter your password";
